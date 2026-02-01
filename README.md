@@ -1,21 +1,21 @@
-## Cute Birthday Cake App I made for my boyfriend : ) 
+# 🎂 Interactive Birthday Card
 
-## Here are the steps to use this
+A fun, interactive birthday greeting built with React.
 
-#### Cloning
-`git clone https://github.com/tinabyte/happybdaymonkey`
+## ✨ Features
+- Pixel-art animated cake
+- Blow-to-extinguish candle using microphone input
+- Confetti celebration
+- Popup message
+- Responsive design (desktop & mobile)
 
-#### Installing dependencies
-go to project directory and `npm i` or `npm install`
+## 🛠️ Tech Stack
+- React
+- Web Audio API
+- CSS animations
 
-#### Running the project
-go to project directory and `npm start`
-
-
-
-
-## Follow my github to follow along my projects (^_−)−☆
-
-
-https://github.com/user-attachments/assets/d2a3a3c2-eba5-49c0-9bc6-bb4a0c01784b
+## 🚀 How to Run
+```bash
+npm install
+npm start
 
